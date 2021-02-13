@@ -1,5 +1,9 @@
 This is our knowledge database, I will post some useful links and code snippet here.
 
+> > [Useful Links](https://github.com/Tyanyie/InstantGallery/wiki#useful-links)
+
+> > [Code Snippets](https://github.com/Tyanyie/InstantGallery/wiki#code-snippets)
+
 ## Design to Follow
 
 ![page 1](https://s3.ax1x.com/2021/02/13/yryBLj.png)
