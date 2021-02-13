@@ -1,8 +1,8 @@
 This is our knowledge database, I will post some useful links and code snippet here.
 
-> > [Useful Links](https://github.com/Tyanyie/InstantGallery/wiki#useful-links)
+> [Useful Links](https://github.com/Tyanyie/InstantGallery/wiki#useful-links)
 
-> > [Code Snippets](https://github.com/Tyanyie/InstantGallery/wiki#code-snippets)
+> [Code Snippets](https://github.com/Tyanyie/InstantGallery/wiki#code-snippets)
 
 ## Design to Follow
 
