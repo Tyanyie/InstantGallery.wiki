@@ -24,6 +24,7 @@ This is our knowledge database, I will post some useful links and code snippet h
 
 ### Tutorials may be useful for our app implementation
 
+
 [Display Photos from gallery](https://www.youtube.com/watch?app=desktop&v=qOlkLTOa_Ig&ab_channel=KODDev)
 
 [Gallery turorial](https://www.androidauthority.com/how-to-build-an-image-gallery-app-718976/)
@@ -32,6 +33,7 @@ This is our knowledge database, I will post some useful links and code snippet h
 
 [Android Action Bar Tutorial](http://www.androidhive.info/2013/11/android-working-with-action-bar/)
 
+[Access media on device storage - android developer documentation](https://developer.android.com/training/data-storage/shared/media)
 
 
 ### Android useful open source library
