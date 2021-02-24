@@ -35,6 +35,7 @@ This is our knowledge database, I will post some useful links and code snippet h
 
 [Access media on device storage - android developer documentation](https://developer.android.com/training/data-storage/shared/media)
 
+[How to change app icon](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-icon#0)
 
 ### Android useful open source library
 
