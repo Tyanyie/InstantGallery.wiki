@@ -6,7 +6,7 @@ This is our knowledge database, I will post some useful links and code snippet h
 
 ## Design to Follow
 
-![page 1](https://s3.ax1x.com/2021/02/13/yryBLj.png)
+[![page 1](https://s3.ax1x.com/2021/02/13/yryBLj.png)](https://imgtu.com/i/yryBLj)
 
 ![page 2](https://s3.ax1x.com/2021/02/13/yrycF0.png)
 
